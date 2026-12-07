@@ -35,6 +35,8 @@
 
 .header__logo-image {
   display: block;
+  width: 136px;
+  margin: 0 auto;
 }
 
 .address {
@@ -89,17 +91,11 @@
 .aligned-text_center {
   margin-top: 20px;
   text-align: center;
-  line-height: 1;
 }
 
 .aligned-text_right {
   margin-top: 20px;
   text-align: right;
-  line-height: 1;
-}
-
-.letter-spacing-extended {
-  letter-spacing: 60px;
 }
 
 .no-letter-spacing {
@@ -113,13 +109,13 @@
   justify-content: flex-end;
   align-items: center;
   gap: 78px;
-  margin-top: 135px;
+  margin-top: 105px;
 }
 
 .cover__description-text {
   font-size: 22px;
   line-height: 1.27;
-  word-spacing: 18px;
+  word-spacing: 23px;
   text-transform: uppercase;
 }
 
@@ -218,7 +214,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  margin: 146px 24px 180px;
+  margin: 155px 24px 180px;
 }
 
 .about__logo {
